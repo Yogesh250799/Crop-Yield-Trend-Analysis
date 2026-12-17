@@ -1,4 +1,4 @@
-<!-- SCREENSHOT: paste a screenshot of the dashboard here, e.g. ![dashboard](dashboard.png) -->
+![Crop Yield dashboard](crop-yield-dashboard.jpg)
 
 # Crop Yield Trend Analysis
 
@@ -10,6 +10,19 @@ The model-design document names `crop_yield.csv` as the source input. That CSV i
 
 ## How it was built
 `Capstone Project.sql` creates the `CY_Capstone` database and contains queries for crop and season comparisons, production, yield, cultivated area, input use and crop rankings. The model-design document describes a single-table Power BI model, measures for total production, average yield and cultivated area, and charts and filters for comparing crops and years. The `.pbix` report and the design PDF are included in the repository.
+
+## What the dashboard shows
+
+A single page: five KPI cards across the top, the charts below them, and the detail table and filters on the right.
+
+- **KPI cards:** total area, total production, average yield, total fertilizer and total pesticide for the whole dataset.
+- **Production, pesticide and fertilizer by state** (bar chart): how the states compare on all three measures.
+- **Yield against fertilizer** and **yield against pesticide** (two scatter charts, one point per crop): whether heavier input use lines up with higher yield.
+- **Annual rainfall and yield by season** (scatter): yield plotted against rainfall and coloured by season.
+- **Yield by season** (pie): how total yield splits across Whole Year, Kharif, Rabi, Summer, Winter and Autumn.
+- **Average yield by crop year** (line): the trend across the crop years in the data, 1997 to 2018.
+- **Crop table:** crop, state, season and crop year for each row.
+- **Slicers:** state and crop, which filter the whole page.
 
 ## Questions explored
 - How do production and average yield vary by crop, season and state?
