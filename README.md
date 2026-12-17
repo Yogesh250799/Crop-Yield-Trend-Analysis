@@ -20,7 +20,7 @@ A single page: five KPI cards across the top, the charts below them, and the det
 - **Yield against fertilizer** and **yield against pesticide** (two scatter charts, one point per crop): whether heavier input use lines up with higher yield.
 - **Annual rainfall and yield by season** (scatter): yield plotted against rainfall and coloured by season.
 - **Yield by season** (pie): how total yield splits across Whole Year, Kharif, Rabi, Summer, Winter and Autumn.
-- **Average yield by crop year** (line): the trend across the crop years in the data, 1997 to 2018.
+- **Average yield by crop year** (line): the trend across the crop years in the data, 1997 to 2020.
 - **Crop table:** crop, state, season and crop year for each row.
 - **Slicers:** state and crop, which filter the whole page.
 
